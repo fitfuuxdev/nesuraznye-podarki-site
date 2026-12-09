@@ -1,0 +1,6 @@
+.office-verify/
+_local/
+_*.html
+_*.png
+verify.log
+.env
